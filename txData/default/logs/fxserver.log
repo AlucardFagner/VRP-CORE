@@ -1,0 +1,2379 @@
+================================================================
+======== Log Rotated - 06/08/2025 09:51:24                      
+================================================================
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [7592] FXServer Starting - 06/08/2025 09:51:26         
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 80 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl] server thread hitch warning: timer interval of 171 milliseconds
+[      script:oxmysql] Database server connection established!
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[      script:oxmysql] An update is available for oxmysql (current version: 2.6.0)
+[      script:oxmysql] https://github.com/overextended/oxmysql/releases/tag/v2.12.0
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ citizen-server-impl] server thread hitch warning: timer interval of 185 milliseconds
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [7320] FXServer Starting - 06/08/2025 10:06:04         
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export query_async in resource oxmysql
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export query_async in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export query_async in resource oxmysql
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export query_async in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export query_async in resource oxmysql
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [23944] FXServer Starting - 06/08/2025 10:13:26        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export executeSync in resource oxmysql
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export executeSync in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export executeSync in resource oxmysql
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:22: No such export executeSync in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [24084] FXServer Starting - 06/08/2025 10:16:11        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: No such export query_async in resource oxmysql
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: No such export query_async in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: No such export query_async in resource oxmysql
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: No such export query_async in resource oxmysql
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [18960] FXServer Starting - 06/08/2025 10:16:43        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:23)
+[          script:vrp] > fn (@vrp/modules/prepare.lua:165)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:23)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:23)
+[          script:vrp] > f (@vrp/modules/server.lua:1321)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:23: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:23)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [17404] FXServer Starting - 06/08/2025 10:17:36        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > fn (@vrp/modules/prepare.lua:165)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > f (@vrp/modules/server.lua:1322)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [15792] FXServer Starting - 06/08/2025 10:18:03        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > fn (@vrp/modules/prepare.lua:165)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > f (@vrp/modules/server.lua:1322)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [1772] FXServer Starting - 06/08/2025 10:20:00         
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > fn (@vrp/modules/prepare.lua:165)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > f (@vrp/modules/server.lua:1322)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (field 'query')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [21620] FXServer Starting - 06/08/2025 10:21:41        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-scripting-core] Creating script environments for vrp
+[           resources] Started resource vrp
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > fn (@vrp/modules/prepare.lua:165)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@garages/server-side/core.lua:841)
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > Query (@vrp/modules/server.lua:24)
+[          script:vrp] > f (@vrp/modules/server.lua:1322)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > GetSrvData (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@plants/server-side/core.lua:160)
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[          script:vrp] SCRIPT ERROR: @vrp/modules/server.lua:24: attempt to index a nil value (global 'MySQL')
+[          script:vrp] > f (@vrp/modules/server.lua:24)
+[          script:vrp] > handler (rp/lib/Proxy.lua:50)
+[          script:vrp] > Query (rp/lib/Proxy.lua:33)
+[          script:vrp] > fn (@propertys/server-side/core.lua:414)
+[ citizen-server-impl] sync thread hitch warning: timer interval of 372 milliseconds
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [21736] FXServer Starting - 06/08/2025 10:29:46        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-resources-core] Could not find dependency oxmysql for resource vrp.
+[ citizen-server-impl] Couldn't start resource vrp.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[ citizen-server-impl] sync thread hitch warning: timer interval of 142 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 125 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 229 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 159 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 373 milliseconds
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [23440] FXServer Starting - 06/08/2025 10:33:41        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-resources-core] Could not find dependency oxmysql for resource vrp.
+[ citizen-server-impl] Couldn't start resource vrp.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+[ citizen-server-impl] sync thread hitch warning: timer interval of 461 milliseconds
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [25160] FXServer Starting - 06/08/2025 10:37:26        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-resources-core] Could not find dependency oxmysql for resource vrp.
+[ citizen-server-impl] Couldn't start resource vrp.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [22812] FXServer Starting - 06/08/2025 10:43:31        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-resources-core] Could not find dependency oxmysql for resource vrp.
+[ citizen-server-impl] Couldn't start resource vrp.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"Alucard_Fagner\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [23508] FXServer Starting - 06/08/2025 10:47:44        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[   resources:oxmysql] Warning: oxmysql does not have a resource manifest (fxmanifest.lua)
+[           resources] Found 80 resources.
+[           resources] 1 warning was encountered.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[ citizen-server-impl] Could not open myLogo.png for reading.
+[resources:cfx-summer] Warning: could not find file `stream/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Warning: could not find file `stream/*/*/*/**` (defined in fxmanifest.lua:6)
+[resources:cfx-summer] Asset cfx-summerz/bs_int_txd.ytd uses 18.8 MiB of physical memory.
+[resources:cfx-summer] Asset cfx-summerz/weazel_txd.ytd uses 27.5 MiB of physical memory.
+[           resources] Started resource cfx-summerz (5 warnings)
+[ citizen-server-impl] Couldn't find resource category [addons].
+[ citizen-server-impl] Couldn't find resource oxmysql.
+[    c-resources-core] Could not find dependency oxmysql for resource vrp.
+[ citizen-server-impl] Couldn't start resource vrp.
+[    c-scripting-core] Creating script environments for admin
+[           resources] Started resource admin
+[           resources] Started resource animacoes
+[    c-scripting-core] Creating script environments for arena
+[           resources] Started resource arena
+[    c-scripting-core] Creating script environments for bank
+[           resources] Started resource bank
+[    c-scripting-core] Creating script environments for barbershop
+[           resources] Started resource barbershop
+[    c-scripting-core] Creating script environments for blipsystem
+[           resources] Started resource blipsystem
+[           resources] Started resource cemitery
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[    c-scripting-core] Creating script environments for chest
+[           resources] Started resource chest
+[    c-scripting-core] Creating script environments for crafting
+[           resources] Started resource crafting
+[           resources] Started resource creative
+[           resources] Started resource deliver
+[    c-scripting-core] Creating script environments for doors
+[           resources] Started resource doors
+[    c-scripting-core] Creating script environments for dynamic
+[           resources] Started resource dynamic
+[    c-scripting-core] Creating script environments for engine
+[           resources] Started resource engine
+[    c-scripting-core] Creating script environments for evidence
+[           resources] Started resource evidence
+[    c-scripting-core] Creating script environments for farmer
+[           resources] Started resource farmer
+[    c-scripting-core] Creating script environments for garages
+[           resources] Started resource garages
+[    c-scripting-core] Creating script environments for helicrash
+[           resources] Started resource helicrash
+[           resources] Started resource hoverfy
+[    c-scripting-core] Creating script environments for hud
+[           resources] Started resource hud
+[    c-scripting-core] Creating script environments for impound
+[           resources] Started resource impound
+[    c-scripting-core] Creating script environments for inspect
+[           resources] Started resource inspect
+[    c-scripting-core] Creating script environments for inventory
+[           resources] Started resource inventory
+[           resources] Started resource keyboard
+[           resources] Started resource loading
+[    c-scripting-core] Creating script environments for lscustoms
+[           resources] Started resource lscustoms
+[    c-scripting-core] Creating script environments for luckywheel
+[           resources] Started resource luckywheel
+[           resources] Started resource metas
+[           resources] Started resource notebook
+[           resources] Started resource notify
+[           resources] Started resource notifycall
+[           resources] Started resource notifyitens
+[    c-scripting-core] Creating script environments for paramedic
+[           resources] Started resource paramedic
+[    c-scripting-core] Creating script environments for plants
+[           resources] Started resource plants
+[    c-scripting-core] Creating script environments for player
+[           resources] Started resource player
+[    c-scripting-core] Creating script environments for police
+[           resources] Started resource police
+[    c-scripting-core] Creating script environments for postit
+[           resources] Started resource postit
+[    c-scripting-core] Creating script environments for propertys
+[           resources] Started resource propertys
+[    c-scripting-core] Creating script environments for races
+[           resources] Started resource races
+[    c-scripting-core] Creating script environments for radio
+[           resources] Started resource radio
+[           resources] Started resource request
+[    c-scripting-core] Creating script environments for robberys
+[           resources] Started resource robberys
+[           resources] Started resource safecrack
+[    c-scripting-core] Creating script environments for service
+[           resources] Started resource service
+[    c-scripting-core] Creating script environments for shops
+[           resources] Started resource shops
+[           resources] Started resource showme
+[    c-scripting-core] Creating script environments for skinshop
+[           resources] Started resource skinshop
+[    c-scripting-core] Creating script environments for slotmachine
+[           resources] Started resource slotmachine
+[    c-scripting-core] Creating script environments for spawn
+[           resources] Started resource spawn
+[           resources] Started resource survival
+[    c-scripting-core] Creating script environments for tablet
+[           resources] Started resource tablet
+[    c-scripting-core] Creating script environments for tackle
+[           resources] Started resource tackle
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for target
+[           resources] Started resource target
+[           resources] Started resource taskbar
+[    c-scripting-core] Creating script environments for tattoos
+[           resources] Started resource tattoos
+[    c-scripting-core] Creating script environments for taxi
+[           resources] Started resource taxi
+[    c-scripting-core] Creating script environments for tencode
+[           resources] Started resource tencode
+[    c-scripting-core] Creating script environments for towdriver
+[           resources] Started resource towdriver
+[    c-scripting-core] Creating script environments for trucker
+[           resources] Started resource trucker
+[    c-scripting-core] Creating script environments for trunkchest
+[           resources] Started resource trunkchest
+[           resources] Started resource vehcontrol
+[    c-scripting-core] Creating script environments for warehouse
+[           resources] Started resource warehouse
+[    c-scripting-core] Creating script environments for pma-voice
+[           resources] Started resource pma-voice
+[    c-scripting-core] Creating script environments for screenshot
+[           resources] Started resource screenshot
+[           resources] Started resource sounds
+[           resources] Started resource WEAPON_BRICK
+[           resources] Started resource WEAPON_COLTXM177
+[           resources] Started resource WEAPON_FNFAL
+[           resources] Started resource WEAPON_KARAMBIT
+[           resources] Started resource WEAPON_KATANA
+[           resources] Started resource WEAPON_NAILGUN
+[           resources] Started resource WEAPON_PARAFAL
+[           resources] Started resource WEAPON_SHOES
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://alucard-fagner-lgjp45.users.cfx.re/

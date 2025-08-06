@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "general": {
+    "serverName": "vrp-core"
+  },
+  "server": {
+    "dataPath": "E:/VRPCORE/"
+  }
+}
